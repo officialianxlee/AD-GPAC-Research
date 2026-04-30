@@ -164,6 +164,4 @@ Results are deterministic given the same input data and package versions.
 
 ## Additional Notes
 
-`EEG-preprocessing.ipynb` and `EEG-to-GPAC.ipynb` were executed on Kaggle. The Python and library versions used at the time are not currently recorded, but this information can be retrieved upon request.
-
-The data files after running `EEG-preprocessing.ipynb` and `EEG-to-GPAC.ipynb` can be found at this [Google Drive](https://drive.google.com/drive/folders/1IQKDFJrElVlAd5baIvIMuYKK8tdIkDeZ?usp=sharing) as zip files. 
+`EEG-preprocessing.ipynb` and `EEG-to-GPAC.ipynb` were executed on Kaggle. The Python and library versions used at the time are not currently recorded, but this information can be retrieved upon request. The data files after running `EEG-preprocessing.ipynb` and `EEG-to-GPAC.ipynb` can be found at this [Google Drive](https://drive.google.com/drive/folders/1IQKDFJrElVlAd5baIvIMuYKK8tdIkDeZ?usp=sharing) as zip files. 
