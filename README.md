@@ -8,9 +8,9 @@ Automated detection of Alzheimer's disease (AD) using **Generalised Phase-Amplit
 
 ```
 AD-GPAC Research/
-|-- gpac_features/                  # Per-subject GPAC feature CSVs (raw data/ files not included)
+|-- gpac_features.zip/                  # Per-subject GPAC feature CSVs (raw data)
 |   `-- sub-XXX_gpac_features.csv
-|-- EEG-preprocessing.ipynb         # Step 1 - raw EEG cleaning & epoch extraction (files not included)
+|-- EEG-preprocessing.ipynb         # Step 1 - raw EEG cleaning & epoch extraction
 |-- EEG-to-GPAC.ipynb               # Step 2 - compute GPAC features from EEG epochs
 |-- ADGPAC-RF-model.ipynb           # Step 3 - train & evaluate the best RF classifier
 |-- analysis.ipynb                  # Step 4 - statistical analysis & visualisation
@@ -164,4 +164,4 @@ Results are deterministic given the same input data and package versions.
 
 ## Additional Notes
 
-`EEG-preprocessing.ipynb` and `EEG-to-GPAC.ipynb` were executed on Kaggle. The Python and library versions used at the time are not currently recorded, but this information can be retrieved upon request. The data files after running `EEG-preprocessing.ipynb` and `EEG-to-GPAC.ipynb` can be found at this [Google Drive](https://drive.google.com/drive/folders/1IQKDFJrElVlAd5baIvIMuYKK8tdIkDeZ?usp=sharing) as zip files. 
+`EEG-preprocessing.ipynb` and `EEG-to-GPAC.ipynb` were executed on Kaggle. The Python and library versions used at the time are not currently recorded, but this information can be retrieved upon request. The data files after running `EEG-preprocessing.ipynb` can be found at this [Google Drive](https://drive.google.com/drive/folders/1IQKDFJrElVlAd5baIvIMuYKK8tdIkDeZ?usp=sharing) as a zip file. 
