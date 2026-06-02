@@ -1,5 +1,8 @@
 # AD-GPAC Research
 
+[![DOI](https://sandbox.zenodo.org/badge/1073300348.svg)](https://handle.test.datacite.org/10.5072/zenodo.507871)
+
+
 Automated detection of Alzheimer's disease (AD) using **Generalised Phase-Amplitude Coupling (GPAC)** features extracted from resting-state EEG, classified with a Random Forest.
 
 ---
