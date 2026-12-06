@@ -1,0 +1,29 @@
+# Python / Jupyter caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Raw and intermediate EEG datasets (download from OpenNeuro ds004504)
+ONraw/
+ONpreprocessed_eeg/
+gpac_features/
+matched_bandwidth/
+band_power/
+
+# Generated analysis outputs & temporary caches (reproducible via scripts/)
+results/
+figures/
+cache/
+
+# OS / LaTeX scratch files
+.DS_Store
+Thumbs.db
+*.aux
+*.bbl
+*.blg
+*.log
+*.out

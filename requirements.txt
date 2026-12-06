@@ -1,0 +1,10 @@
+# Tested with Python 3.11.7 (exact versions used for the revised IEEE TNSRE manuscript)
+numpy==2.3.3
+pandas==2.3.3
+scipy==1.16.2
+scikit-learn==1.7.2
+PyWavelets==1.8.0
+mne==1.11.0
+matplotlib==3.10.6
+joblib==1.5.3
+xgboost==3.2.0
