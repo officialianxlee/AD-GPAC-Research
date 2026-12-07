@@ -5,7 +5,7 @@
 Code and reproducible analysis pipeline for:
 
 > **Classification of Alzheimer's Disease Using EEG-Based Phase–Amplitude Cross-Frequency Coupling**  
-> Ian X. Lee, Victor Mitea, Adam Gravitis, Efe Tascigolu, and Berj L. Bardakjian  
+> Ian X. Lee, Victor Mitea, James Rupert, Adam Gravitis, Efe Tascigolu, Christopher Knight, and Berj L. Bardakjian  
 > *IEEE Transactions on Neural Systems and Rehabilitation Engineering (under revision)*
 
 ---
@@ -118,4 +118,4 @@ python tests/test_reproduction.py
 
 ## Acknowledgments
 
-Research is generously supported by the Natural Sciences and Engineering Research Council of Canada (NSERC), Compute Ontario (computeontario.ca), and the Digital Research Alliance of Canada (alliancecan.ca). The authors also thank James Rupert and Christopher Knight for their valuable contributions to this work.
+Research is generously supported by the Natural Sciences and Engineering Research Council of Canada (NSERC), Compute Ontario (computeontario.ca), and the Digital Research Alliance of Canada (alliancecan.ca).
